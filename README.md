@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠 Технологический стек
+##  Технологический стек
 
 **ОС и инфраструктура**
 `Windows Server 2022` `Linux` `Ubuntu` `Active Directory` `AD DS` `Group Policy` `GPO`
