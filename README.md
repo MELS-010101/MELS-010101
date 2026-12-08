@@ -8,7 +8,7 @@
 
 ---
 
-## 👤 Обо мне
+##  Обо мне
 
 Изучаю системное администрирование с чёткой целью — стать DevOps-инженером. Мне нравится подход «инфраструктура как код», автоматизация рутины и построение систем, которые работают без постоянного вмешательства человека. Теория заканчивается там, где начинается первый коммит.
 
@@ -27,22 +27,22 @@
 
 ---
 
-## 🚀 Проекты
+##  Проекты
 
-### 🤖 [infra-ansible](https://github.com/MELS-010101/infra-ansible)
+###  [infra-ansible](https://github.com/MELS-010101/infra-ansible)
 Инфраструктура как код на Ansible: LEMP-стек, мониторинг (Prometheus + Grafana),
 харденинг, шифрованные бэкапы и алерты в Telegram. Всё прогоняется через CI/CD.
 
-### 🌐 [MELS Portal](https://github.com/MELS-010101/mels-portal-docker) · [live](https://mels-010101.github.io/mels-portal-docker/)
+###  [MELS Portal](https://github.com/MELS-010101/mels-portal-docker) · [live](https://mels-010101.github.io/mels-portal-docker/)
 Личный сайт: статика в Docker-контейнере (`nginx:alpine`), сборка, smoke-тест
 и деплой на GitHub Pages через GitHub Actions.
 
-### 🖥 [Windows Server AD Lab](https://github.com/MELS-010101/windows-server-ad-lab)
+###  [Windows Server AD Lab](https://github.com/MELS-010101/windows-server-ad-lab)
 Корпоративная инфраструктура с нуля на Windows Server 2022: Active Directory,
 Group Policy, внутренний портал на IIS, файрвол и резервное копирование.
 ---
 
-## 📬 Контакты
+##  Контакты
 
 **GitHub:** MELS-010101
 
@@ -52,8 +52,6 @@ Group Policy, внутренний портал на IIS, файрвол и ре
 </div>
 
 ---
-
-## 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MELS-010101/MELS-010101/output/github-snake-dark.svg" />
