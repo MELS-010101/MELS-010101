@@ -43,6 +43,11 @@ Group Policy, внутренний портал на IIS, файрвол и ре
 
 
 ### [sysadmin-toolkit](https://github.com/MELS-010101/sysadmin-toolkit) — Набор инструментов и скриптов для системного администратора.
+
+
+### 🌐 [Network Models Explorer](https://github.com/MELS-010101/Network-models-explorer)
+Интерактивный визуализатор моделей OSI и TCP/IP. Помогает наглядно разобраться в инкапсуляции данных и работе сетевых уровней.
+
 ---
 
 ##  Контакты
