@@ -42,7 +42,7 @@
 Group Policy, внутренний портал на IIS, файрвол и резервное копирование.
 
 
-### [sysadmin-toolkit](https://github.com/MELS-010101/sysadmin-toolkit)** — Набор инструментов и скриптов для системного администратора.
+### [sysadmin-toolkit](https://github.com/MELS-010101/sysadmin-toolkit) — Набор инструментов и скриптов для системного администратора.
 ---
 
 ##  Контакты
