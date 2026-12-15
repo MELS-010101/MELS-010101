@@ -29,24 +29,11 @@
 
 ##  Проекты
 
-###  [infra-ansible](https://github.com/MELS-010101/infra-ansible)
-Инфраструктура как код на Ansible: LEMP-стек, мониторинг (Prometheus + Grafana),
-харденинг, шифрованные бэкапы и алерты в Telegram. Всё прогоняется через CI/CD.
-
-###  [MELS Portal](https://github.com/MELS-010101/mels-portal-docker) · [live](https://mels-010101.github.io/mels-portal-docker/)
-Личный сайт: статика в Docker-контейнере (`nginx:alpine`), сборка, smoke-тест
-и деплой на GitHub Pages через GitHub Actions.
-
-###  [Windows Server AD Lab](https://github.com/MELS-010101/windows-server-ad-lab)
-Корпоративная инфраструктура с нуля на Windows Server 2022: Active Directory,
-Group Policy, внутренний портал на IIS, файрвол и резервное копирование.
-
-
-### [sysadmin-toolkit](https://github.com/MELS-010101/sysadmin-toolkit) — Набор инструментов и скриптов для системного администратора.
-
-
-### [Network Models Explorer](https://github.com/MELS-010101/Network-models-explorer)
-Интерактивный визуализатор моделей OSI и TCP/IP. Помогает наглядно разобраться в инкапсуляции данных и работе сетевых уровней.
+- **[infra-ansible](https://github.com/MELS-010101/infra-ansible)** — Инфраструктура как код на Ansible: LEMP-стек, мониторинг (Prometheus + Grafana), харденинг, шифрованные бэкапы и алерты в Telegram. Всё прогоняется через CI/CD.
+- **[MELS Portal · live](https://github.com/MELS-010101/mels-portal)** — Личный сайт: статика в Docker-контейнере (`nginx:alpine`), сборка, smoke-тест и деплой на GitHub Pages через GitHub Actions.
+- **[Windows Server AD Lab](https://github.com/MELS-010101/windows-server-ad-lab)** — Корпоративная инфраструктура с нуля на Windows Server 2022: Active Directory, Group Policy, внутренний портал на IIS, файрвол и резервное копирование.
+- **[sysadmin-toolkit](https://github.com/MELS-010101/sysadmin-toolkit)** — Набор инструментов и скриптов для системного администратора.
+- **[Network Models Explorer](https://github.com/MELS-010101/Network-models-explorer)** — Интерактивный визуализатор моделей OSI и TCP/IP. Помогает наглядно разобраться в инкапсуляции данных и работе сетевых уровней.
 
 ---
 
