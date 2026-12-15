@@ -40,6 +40,9 @@
 ###  [Windows Server AD Lab](https://github.com/MELS-010101/windows-server-ad-lab)
 Корпоративная инфраструктура с нуля на Windows Server 2022: Active Directory,
 Group Policy, внутренний портал на IIS, файрвол и резервное копирование.
+
+
+### [sysadmin-toolkit](https://github.com/MELS-010101/sysadmin-toolkit)** — Набор инструментов и скриптов для системного администратора.
 ---
 
 ##  Контакты
